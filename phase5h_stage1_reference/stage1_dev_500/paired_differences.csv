@@ -1,0 +1,2 @@
+nodes,pair,streams,hierarchical_gnn_minus_mlp_PPO_pp,hierarchical_gnn_minus_scenario_minimax_pp,hierarchical_gnn_minus_greedy_pp,ladder_gnn_minus_mlp_PPO_pp,ladder_gnn_minus_scenario_minimax_pp,ladder_gnn_minus_greedy_pp,ladder_minus_hierarchical_gnn_mlp_pp
+500,1,3,2.429065648165681,0.36233343892872655,2.4195649118586147,-0.6744819120006537,-1.0197684454651041,-0.6744819120006537,-3.103547560166335
