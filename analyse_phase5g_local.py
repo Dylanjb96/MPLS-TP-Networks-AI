@@ -39,7 +39,7 @@ DEFAULT_OUT = Path("outputs/phase5g/exploratory_diagnostics")
 
 
 def locate(base, auto):
-    """Use one complete source. Never combine raw and archived cohorts."""
+    #Use one complete source. Never combine raw and archived cohorts.
     base = base.expanduser().resolve()
     if base.is_file():
         return "bundle", base
