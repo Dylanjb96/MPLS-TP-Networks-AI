@@ -1,0 +1,13 @@
+family,first,second,same_route,different_route,first_only,second_only,both_reject,different_route_pct_both_admitted
+hierarchical,gnn_PPO,mlp_PPO,49163,40066,7490,4963,12318,44.9024420312
+hierarchical,gnn_PPO,scenario_minimax,57454,34288,4977,5805,11476,37.3743759674
+hierarchical,gnn_PPO,greedy,49207,40018,7494,4961,12320,44.8506584477
+hierarchical,mlp_PPO,scenario_minimax,53802,35890,4500,7855,11953,40.0147170316
+hierarchical,mlp_PPO,greedy,93489,490,213,207,19601,0.521393077177
+hierarchical,scenario_minimax,greedy,53808,35865,7874,4513,11940,39.9953163159
+ladder,gnn_PPO,mlp_PPO,40437,46083,5464,8369,13647,53.2628294036
+ladder,gnn_PPO,scenario_minimax,36522,50163,5299,8723,13293,57.8681432774
+ladder,gnn_PPO,greedy,40440,46078,5466,8364,13652,53.2582815137
+ladder,mlp_PPO,scenario_minimax,59007,31880,4002,4521,14590,35.0765235952
+ladder,mlp_PPO,greedy,94782,72,35,28,19083,0.07590612942
+ladder,scenario_minimax,greedy,59019,31865,4524,3998,14594,35.0611768848
